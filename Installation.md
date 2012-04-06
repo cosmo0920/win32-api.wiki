@@ -1,6 +1,6 @@
 ## Installation
 
-gem install win32-api
+    gem install win32-api
 
 ## One Click Installer
 
