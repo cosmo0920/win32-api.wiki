@@ -3,4 +3,4 @@
 * [Installation](https://github.com/djberg96/win32-api/wiki/Installation)
 * [Getting Started](https://github.com/djberg96/win32-api/wiki/Getting-Started)
 * [Function Prototypes](https://github.com/djberg96/win32-api/wiki/Function-Prototypes)
-* [Function Prototypes](https://github.com/djberg96/win32-api/wiki/FFI)
+* [Please Use FFI Instead](https://github.com/djberg96/win32-api/wiki/FFI)
