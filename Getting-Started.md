@@ -24,7 +24,7 @@ The first argument to the constructor is a string with the name of the function 
 For out _GetUserName_ function we need to create a couple of variables before we call the function. We'll need a string buffer and a long pointer. A string buffer is just what it sounds like, a empty string, filled with "\000", long enough to hold the results. The second is a pointer to a long.
 
     buffer = 0.chr * 32           # A string of "\000" chars
-    dwptr  = [buf.size].pack('L') # This effectively gives us a pointer address
+    dwptr  = [buffer.size].pack('L') # This effectively gives us a pointer address
 
 ### Calling the function
 
